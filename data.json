@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-04T09:16:00.504922+08:00",
-  "prices_updated_at": "2026-12-04T09:16:00.504922+08:00",
+  "prices_updated_at": "2026-12-04T09:40:43.792527+08:00",
   "report_date_text": "2026 年 12 月 04 日，星期五",
   "news_window": "12/03 13:30",
   "market_tone": "中性",
@@ -8,14 +8,15 @@
   "market_summary": "今日尚無足夠新聞可供摘要，請留意開盤後市場實際反應。",
   "signal_row": [],
   "taiex": {
-    "value": "41,252",
-    "change": "-0.69%",
-    "change_pct": "-0.69%",
-    "tone": "negative",
+    "value": "41,956",
+    "change": "+1.71%",
+    "change_pct": "+1.71%",
+    "tone": "positive",
     "chart_points": [
       41119.55078125,
       41540.0390625,
-      41252.01171875
+      41252.01171875,
+      41955.66015625
     ]
   },
   "markets": [
@@ -39,14 +40,14 @@
     ],
     [
       "日經 225",
-      "62,006.15",
-      "+2.27%",
+      "62,029.71",
+      "+2.30%",
       "positive"
     ],
     [
       "美元／台幣",
-      "32.91",
-      "-0.15%",
+      "32.95",
+      "-0.05%",
       "negative"
     ],
     [
@@ -57,8 +58,8 @@
     ],
     [
       "布蘭特原油",
-      "90.40",
-      "-5.17%",
+      "90.36",
+      "-5.21%",
       "negative"
     ],
     [
@@ -77,9 +78,9 @@
       "signal": "偏多",
       "reason": "受惠納入MSCI成分股及ABF載板族群復甦潮，景碩短期內獲得市場龐大資金青睞。隨著高階載板需求逐步回溫，後續營收成長動能與在AI供應鏈中的競爭實力將是展望關鍵。",
       "tone": "bull",
-      "price": "620.00",
-      "price_change": "+6.90%",
-      "price_trend": "positive",
+      "price": "608.00",
+      "price_change": "-1.94%",
+      "price_trend": "negative",
       "margin": {
         "margin_balance": 15354,
         "margin_change": -295,
@@ -93,8 +94,8 @@
       "signal": "偏多",
       "reason": "聯發科積極拓展AI ASIC與矽光子技術，並於台積電平台完成光學引擎設計定案，中長期高階晶片與通訊商機動能強勁。雖車用領域短期傳出客戶採用延宕，但整體先進製程與AI佈局仍具備成長潛力。",
       "tone": "bull",
-      "price": "3,995.00",
-      "price_change": "+1.78%",
+      "price": "4,080.00",
+      "price_change": "+2.13%",
       "price_trend": "positive",
       "margin": {
         "margin_balance": 11138,
@@ -109,8 +110,8 @@
       "signal": "偏多",
       "reason": "受惠AI需求帶動先進封裝與矽光子（CPO）業務大幅成長，預估CPO營收將突破5億美元，加上持續購置廠務工程擴充產能，整體成長動能明確。短期內在ADR強勢大漲與護盤資金挹注下，基本面與籌碼面皆具正面支撐。",
       "tone": "bull",
-      "price": "588.00",
-      "price_change": "+4.26%",
+      "price": "610.00",
+      "price_change": "+3.74%",
       "price_trend": "positive",
       "margin": {
         "margin_balance": 9432,
