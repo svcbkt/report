@@ -1,124 +1,182 @@
 {
-  "generated_at": "2026-12-04T09:16:00.504922+08:00",
-  "prices_updated_at": "2026-12-04T21:37:04.456671+08:00",
-  "report_date_text": "2026 年 12 月 04 日，星期五",
-  "news_window": "12/03 13:30",
-  "market_tone": "中性",
-  "market_tone_class": "neutral-text",
-  "market_summary": "今日尚無足夠新聞可供摘要，請留意開盤後市場實際反應。",
-  "signal_row": [],
+  "generated_at": "2026-12-07T15:53:26.971767+08:00",
+  "prices_updated_at": "2026-12-07T15:53:26.971767+08:00",
+  "report_date_text": "2026 年 12 月 07 日，星期一",
+  "news_window": "12/07 13:30",
+  "market_tone": "偏空",
+  "market_tone_class": "negative",
+  "market_summary": "短期台股受AI概念股拉回與恐慌性拋售衝擊，技術面大幅受損，大盤短期維持震盪偏空且尋求底部支撐的格局。",
+  "signal_row": [
+    {
+      "label": "美股焦點",
+      "text": "偏空",
+      "arrow": "↓",
+      "tone": "negative"
+    },
+    {
+      "label": "台股焦點",
+      "text": "偏空",
+      "arrow": "↓",
+      "tone": "negative"
+    }
+  ],
   "taiex": {
-    "value": "40,963",
-    "change": "-2.57%",
-    "change_pct": "-2.57%",
+    "value": "38,886",
+    "change": "-5.07%",
+    "change_pct": "-5.07%",
     "tone": "negative",
     "chart_points": [
-      41119.55078125,
       41540.0390625,
       41252.01171875,
       42043.08984375,
-      40963.4609375
+      40963.4609375,
+      38886.28125
     ]
   },
   "markets": [
     [
       "費城半導體",
-      "10,002.29",
-      "+3.90%",
-      "positive"
+      "9,362.48",
+      "-6.40%",
+      "negative"
     ],
     [
       "NASDAQ",
-      "24,773.02",
-      "+0.34%",
-      "positive"
+      "24,186.78",
+      "-2.37%",
+      "negative"
     ],
     [
       "S&P 500",
-      "7,405.98",
-      "+0.06%",
-      "positive"
+      "7,297.07",
+      "-1.47%",
+      "negative"
     ],
     [
       "日經 225",
-      "59,944.73",
-      "-2.70%",
+      "59,623.36",
+      "-0.54%",
       "negative"
     ],
     [
       "美元／台幣",
       "32.98",
-      "+0.05%",
+      "+0.18%",
       "positive"
     ],
     [
       "台積電 ADR",
-      "376.05",
-      "+1.47%",
-      "positive"
+      "358.41",
+      "-4.69%",
+      "negative"
     ],
     [
       "布蘭特原油",
-      "90.68",
-      "-2.43%",
-      "negative"
+      "92.87",
+      "+1.35%",
+      "positive"
     ],
     [
       "美 10 年債",
-      "5.08%",
-      "-0.00",
+      "5.02%",
+      "-0.05",
       "negative"
     ]
   ],
-  "news": [],
+  "news": [
+    [
+      "輝達爆內控問題重挫，引發AI概念股修正",
+      "受輝達重挫及AI熱潮疑慮影響，台股短期面臨強烈修正壓力，市場情緒偏向恐慌保守。",
+      "偏空",
+      "negative",
+      "美股焦點"
+    ],
+    [
+      "特斯拉電池供應商遭網攻停工影響營運",
+      "受輝達重挫及AI熱潮疑慮影響，台股短期面臨強烈修正壓力，市場情緒偏向恐慌保守。",
+      "偏空",
+      "negative",
+      "美股焦點"
+    ],
+    [
+      "台股重挫逾2000點失守重要關卡",
+      "短期台股受AI概念股拉回與恐慌性拋售衝擊，技術面大幅受損，大盤短期維持震盪偏空且尋求底部支撐的格局。",
+      "偏空",
+      "negative",
+      "台股焦點"
+    ],
+    [
+      "台積電與AI權值股集體遭受重挫",
+      "短期台股受AI概念股拉回與恐慌性拋售衝擊，技術面大幅受損，大盤短期維持震盪偏空且尋求底部支撐的格局。",
+      "偏空",
+      "negative",
+      "台股焦點"
+    ]
+  ],
   "sectors": [],
   "watchlist_holdings": [
     {
-      "symbol": "3189",
-      "name": "景碩",
-      "signal": "偏多",
-      "reason": "受惠納入MSCI成分股及ABF載板族群復甦潮，景碩短期內獲得市場龐大資金青睞。隨著高階載板需求逐步回溫，後續營收成長動能與在AI供應鏈中的競爭實力將是展望關鍵。",
-      "tone": "bull",
-      "price": "577.00",
-      "price_change": "-6.94%",
+      "symbol": "2887",
+      "name": "台新金",
+      "signal": "中性",
+      "reason": "受大盤大跌及市場情緒影響，金融族群短期面臨評價修正壓力。與新光金之合併進度與潛在綜效，將是決定公司中長期獲利成長與規模提升的關鍵。",
+      "tone": "watch",
+      "price": "31.85",
+      "price_change": "-4.78%",
       "price_trend": "negative",
       "margin": {
-        "margin_balance": 15354,
-        "margin_change": -295,
-        "short_balance": 345,
-        "short_change": 23
+        "margin_balance": 35790,
+        "margin_change": 88,
+        "short_balance": 1034,
+        "short_change": 7
+      }
+    },
+    {
+      "symbol": "3189",
+      "name": "景碩",
+      "signal": "偏空",
+      "reason": "短期受大盤多殺多與ETF大規模甩賣影響，股價承受較重修正壓力。惟受惠三星調升DDR5載板價格及先進封裝技術布局，中長期營運仍具回溫動能。",
+      "tone": "bear",
+      "price": "520.00",
+      "price_change": "-9.88%",
+      "price_trend": "negative",
+      "margin": {
+        "margin_balance": 15146,
+        "margin_change": -208,
+        "short_balance": 297,
+        "short_change": -48
       }
     },
     {
       "symbol": "2454",
       "name": "聯發科",
-      "signal": "偏多",
-      "reason": "聯發科積極拓展AI ASIC與矽光子技術，並於台積電平台完成光學引擎設計定案，中長期高階晶片與通訊商機動能強勁。雖車用領域短期傳出客戶採用延宕，但整體先進製程與AI佈局仍具備成長潛力。",
-      "tone": "bull",
-      "price": "3,850.00",
-      "price_change": "-3.63%",
+      "signal": "中性",
+      "reason": "雖然大盤受美國晶片出口管制升級衝擊，但聯發科積極布局先進封裝專利技術，且股價於盤中展現強勁防守韌性。短期表現仍需視大盤利空消化程度與消費性電子終端需求復甦狀況而定。",
+      "tone": "watch",
+      "price": "3,725.00",
+      "price_change": "-3.25%",
       "price_trend": "negative",
       "margin": {
-        "margin_balance": 11138,
-        "margin_change": 365,
+        "margin_balance": 11142,
+        "margin_change": 4,
         "short_balance": 38,
-        "short_change": -3
+        "short_change": 0
       }
     },
     {
       "symbol": "3711",
       "name": "日月光投控",
-      "signal": "偏多",
-      "reason": "受惠AI需求帶動先進封裝與矽光子（CPO）業務大幅成長，預估CPO營收將突破5億美元，加上持續購置廠務工程擴充產能，整體成長動能明確。短期內在ADR強勢大漲與護盤資金挹注下，基本面與籌碼面皆具正面支撐。",
-      "tone": "bull",
-      "price": "579.00",
-      "price_change": "-1.53%",
+      "signal": "偏空",
+      "reason": "受台股大盤大幅修正與半導體族群回檔拖累，日月光投控短期股價呈震盪承壓態勢。中長期展望仍回歸封測產業景氣復甦動能與先進封裝訂單成長狀況。",
+      "tone": "bear",
+      "price": "542.00",
+      "price_change": "-6.39%",
       "price_trend": "negative",
       "margin": {
-        "margin_balance": 9432,
-        "margin_change": -350,
-        "short_balance": 298,
-        "short_change": 20
+        "margin_balance": 9171,
+        "margin_change": -261,
+        "short_balance": 325,
+        "short_change": 27
       }
     }
   ]
