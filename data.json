@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-11T22:52:48.279322+08:00",
-  "prices_updated_at": "2026-12-11T22:52:48.279322+08:00",
+  "prices_updated_at": "2026-12-12T00:00:33.809192+08:00",
   "report_date_text": "2026 年 12 月 11 日，星期五",
   "news_window": "12/11 13:30",
   "market_tone": "偏空",
@@ -27,65 +27,64 @@
     }
   ],
   "taiex": {
-    "value": "36,814",
-    "change": "-5.31%",
-    "change_pct": "-5.31%",
-    "tone": "negative",
+    "value": "38,880",
+    "change": "+0.64%",
+    "change_pct": "+0.64%",
+    "tone": "positive",
     "chart_points": [
       38886.28125,
       38976.80859375,
       38633.2890625,
-      38880.12109375,
-      36814.390625
+      38880.12109375
     ]
   },
   "markets": [
     [
       "費城半導體",
-      "8,978.36",
-      "+2.09%",
+      "9,043.81",
+      "+2.83%",
       "positive"
     ],
     [
       "NASDAQ",
-      "23,412.71",
-      "+0.34%",
+      "23,573.47",
+      "+1.02%",
       "positive"
     ],
     [
       "S&P 500",
-      "7,051.69",
-      "+0.07%",
+      "7,091.64",
+      "+0.64%",
       "positive"
     ],
     [
       "日經 225",
-      "57,564.61",
-      "-3.76%",
-      "negative"
+      "59,814.04",
+      "+0.77%",
+      "positive"
     ],
     [
       "美元／台幣",
-      "33.07",
-      "+0.23%",
+      "33.06",
+      "+0.18%",
       "positive"
     ],
     [
       "台積電 ADR",
-      "325.61",
-      "+0.41%",
+      "327.43",
+      "+0.98%",
       "positive"
     ],
     [
       "布蘭特原油",
-      "82.74",
-      "-8.25%",
+      "83.01",
+      "-7.95%",
       "negative"
     ],
     [
       "美 10 年債",
-      "4.88%",
-      "-0.05",
+      "4.87%",
+      "-0.06",
       "negative"
     ]
   ],
@@ -127,9 +126,9 @@
       "signal": "偏空",
       "reason": "受大盤急挫與外資大幅調節影響，短期股價籌碼面承壓，惟金融族群發揮抗跌防禦特性且獲投信加碼布局。隨著銀行端帳號與系統整合推進，中長期展望將聚焦於併購完成後的綜效發揮。",
       "tone": "bear",
-      "price": "30.85",
-      "price_change": "-3.89%",
-      "price_trend": "negative",
+      "price": "nan",
+      "price_change": "+nan%",
+      "price_trend": "neutral-text",
       "margin": {
         "margin_balance": 36154,
         "margin_change": -69,
@@ -143,9 +142,9 @@
       "signal": "偏空",
       "reason": "短期受整體大盤大幅回檔與載板族群賣壓影響，股價面臨強烈修正與打底壓力。中長期仍需觀察全球半導體庫存去化進度及GPU載板需求復甦狀況。",
       "tone": "bear",
-      "price": "427.50",
-      "price_change": "-10.00%",
-      "price_trend": "negative",
+      "price": "nan",
+      "price_change": "+nan%",
+      "price_trend": "neutral-text",
       "margin": {
         "margin_balance": 14821,
         "margin_change": 227,
@@ -159,9 +158,9 @@
       "signal": "中性",
       "reason": "受惠資料中心客製化晶片（ASIC）放量帶動，聯發科11月營收創單月歷史新高，並積極布局先進封裝與車用平台展現長線優勢。然而短期股價受大盤重挫與外資提款壓抑，表現呈現基本面強勁與籌碼面震盪拉扯的局勢。",
       "tone": "watch",
-      "price": "3,485.00",
-      "price_change": "-8.17%",
-      "price_trend": "negative",
+      "price": "nan",
+      "price_change": "+nan%",
+      "price_trend": "neutral-text",
       "margin": {
         "margin_balance": 11108,
         "margin_change": -13,
@@ -175,9 +174,9 @@
       "signal": "中性",
       "reason": "日月光投控受惠AI需求，營收連續5個月創高且同環比雙增，並持續追加資本支出擴充封測設備，基本面十分強勁。惟短期受大盤重挫及法人賣壓拖累，短線走勢呈震盪整理格局。",
       "tone": "watch",
-      "price": "490.00",
-      "price_change": "-8.58%",
-      "price_trend": "negative",
+      "price": "nan",
+      "price_change": "+nan%",
+      "price_trend": "neutral-text",
       "margin": {
         "margin_balance": 9416,
         "margin_change": 394,
