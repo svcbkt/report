@@ -1,17 +1,23 @@
 {
-  "generated_at": "2026-12-14T21:55:24.475397+08:00",
-  "prices_updated_at": "2026-12-14T23:12:04.349842+08:00",
-  "report_date_text": "2026 年 12 月 14 日，星期一",
-  "news_window": "12/14 13:30",
-  "market_tone": "中性",
-  "market_tone_class": "neutral-text",
-  "market_summary": "台股短線在權值股止跌與外資回流下嘗試築底反彈，惟次族群走勢分化顯著。預期大盤短期將於缺口與整數關卡間維持震盪洗盤格局。",
+  "generated_at": "2026-12-16T03:24:52.718355+08:00",
+  "prices_updated_at": "2026-12-16T03:24:52.718355+08:00",
+  "report_date_text": "2026 年 12 月 16 日，星期三",
+  "news_window": "12/15 13:30",
+  "market_tone": "偏空",
+  "market_tone_class": "negative",
+  "market_summary": "受美股費半大跌與法人同步提款衝擊，台股短線面臨較強烈的修正壓力。大盤短期將尋求支撐，仍需視台積電關鍵關卡能否守穩與美股止跌訊號。",
   "signal_row": [
     {
+      "label": "美股焦點",
+      "text": "偏多",
+      "arrow": "↑",
+      "tone": "positive"
+    },
+    {
       "label": "台股焦點",
-      "text": "中性",
-      "arrow": "→",
-      "tone": "neutral-text"
+      "text": "偏空",
+      "arrow": "↓",
+      "tone": "negative"
     }
   ],
   "taiex": {
@@ -20,7 +26,6 @@
     "change_pct": "+0.58%",
     "tone": "positive",
     "chart_points": [
-      38976.80859375,
       38633.2890625,
       38880.12109375,
       36814.390625,
@@ -30,69 +35,148 @@
   "markets": [
     [
       "費城半導體",
-      "9,323.06",
-      "+1.69%",
+      "9,017.60",
+      "+1.48%",
       "positive"
     ],
     [
       "NASDAQ",
-      "23,840.56",
-      "+1.07%",
+      "23,345.81",
+      "+0.16%",
       "positive"
     ],
     [
       "S&P 500",
-      "7,113.43",
-      "+0.67%",
-      "positive"
+      "6,953.51",
+      "-0.44%",
+      "negative"
     ],
     [
       "日經 225",
-      "57,564.61",
-      "-3.76%",
-      "negative"
+      "58,683.56",
+      "+1.94%",
+      "positive"
     ],
     [
       "美元／台幣",
-      "33.03",
-      "-0.02%",
-      "negative"
+      "33.09",
+      "+0.13%",
+      "positive"
     ],
     [
       "台積電 ADR",
-      "334.11",
-      "+0.95%",
-      "positive"
+      "320.55",
+      "-0.82%",
+      "negative"
     ],
     [
       "布蘭特原油",
-      "85.37",
-      "+0.71%",
-      "positive"
+      "81.89",
+      "-3.41%",
+      "negative"
     ],
     [
       "美 10 年債",
-      "4.89%",
-      "+0.01",
-      "positive"
+      "4.83%",
+      "-0.03",
+      "negative"
     ]
   ],
   "news": [
     [
-      "台股震盪拉高，台積電帶頭止跌守住整數關卡",
-      "台股短線在權值股止跌與外資回流下嘗試築底反彈，惟次族群走勢分化顯著。預期大盤短期將於缺口與整數關卡間維持震盪洗盤格局。",
-      "中性",
-      "neutral-text",
+      "甲骨文強勁財測緩解AI疑慮，帶動期指上漲",
+      "受美股甲骨文財報亮眼與AI概念股回升帶動，台股短期內電子與AI供應鏈可望獲得提振，大盤呈現震盪偏多格局。",
+      "偏多",
+      "positive",
+      "美股焦點"
+    ],
+    [
+      "蘋果德州廠出貨首批美製Mac mini搶市",
+      "受美股甲骨文財報亮眼與AI概念股回升帶動，台股短期內電子與AI供應鏈可望獲得提振，大盤呈現震盪偏多格局。",
+      "偏多",
+      "positive",
+      "美股焦點"
+    ],
+    [
+      "外資與投信擴大賣超，台股重挫926點",
+      "受美股費半大跌與法人同步提款衝擊，台股短線面臨較強烈的修正壓力。大盤短期將尋求支撐，仍需視台積電關鍵關卡能否守穩與美股止跌訊號。",
+      "偏空",
+      "negative",
       "台股焦點"
     ],
     [
-      "族群分化，PCB與封測走弱、資安逆勢強勢",
-      "台股短線在權值股止跌與外資回流下嘗試築底反彈，惟次族群走勢分化顯著。預期大盤短期將於缺口與整數關卡間維持震盪洗盤格局。",
-      "中性",
-      "neutral-text",
+      "美股費半暴跌拖累，台積電守兩千元",
+      "受美股費半大跌與法人同步提款衝擊，台股短線面臨較強烈的修正壓力。大盤短期將尋求支撐，仍需視台積電關鍵關卡能否守穩與美股止跌訊號。",
+      "偏空",
+      "negative",
       "台股焦點"
     ]
   ],
   "sectors": [],
-  "watchlist_holdings": []
+  "watchlist_holdings": [
+    {
+      "symbol": "2887",
+      "name": "台新金",
+      "signal": "中性",
+      "reason": "前11月累計稅後淨利年增113%，EPS 2.77元創歷史新高，展現強勁基本面。惟金融業單月獲利受市場震盪拖累，短期需觀察股市波動對投資收益之影響。",
+      "tone": "watch",
+      "price": "nan",
+      "price_change": "+nan%",
+      "price_trend": "neutral-text",
+      "margin": {
+        "margin_balance": 36331,
+        "margin_change": 773,
+        "short_balance": 1015,
+        "short_change": -12
+      }
+    },
+    {
+      "symbol": "3189",
+      "name": "景碩",
+      "signal": "中性",
+      "reason": "受惠AI晶片掀起載板材料升級革命，景碩中長期產業趨勢具支撐力。惟短期受到載板族群劇烈修正與投信籌碼賣壓影響，仍需觀察營收表現及產能利用率是否築底回升。",
+      "tone": "watch",
+      "price": "nan",
+      "price_change": "+nan%",
+      "price_trend": "neutral-text",
+      "margin": {
+        "margin_balance": 13281,
+        "margin_change": -1197,
+        "short_balance": 282,
+        "short_change": 139
+      }
+    },
+    {
+      "symbol": "2454",
+      "name": "聯發科",
+      "signal": "中性",
+      "reason": "聯發科受惠於旗艦晶片價格調漲與11月營收逆勢暴增，加上傳出取得AI TPU客製化晶片新訂單，營運具強勁支撐。然而短期受大盤拉回與高股息ETF換股賣壓影響，股價呈現震盪整理走勢。",
+      "tone": "watch",
+      "price": "nan",
+      "price_change": "+nan%",
+      "price_trend": "neutral-text",
+      "margin": {
+        "margin_balance": 11028,
+        "margin_change": -50,
+        "short_balance": 32,
+        "short_change": -2
+      }
+    },
+    {
+      "symbol": "3711",
+      "name": "日月光投控",
+      "signal": "中性",
+      "reason": "受惠於AI與ASIC封測強勁需求，子公司加碼資本支出深化設備產能，中長期營運展望健全。惟短期受到大盤修正與法人籌碼調節影響，營收動能仍待進一步消化量縮震盪格局。",
+      "tone": "watch",
+      "price": "nan",
+      "price_change": "+nan%",
+      "price_trend": "neutral-text",
+      "margin": {
+        "margin_balance": 9068,
+        "margin_change": -51,
+        "short_balance": 297,
+        "short_change": 41
+      }
+    }
+  ]
 }
