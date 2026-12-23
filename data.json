@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-22T14:30:13.793874+08:00",
-  "prices_updated_at": "2026-12-22T15:15:35.807768+08:00",
-  "report_date_text": "2026 年 12 月 22 日，星期二",
-  "news_window": "12/22 13:30",
+  "generated_at": "2026-12-23T13:47:22.849276+08:00",
+  "prices_updated_at": "2026-12-23T13:47:22.849276+08:00",
+  "report_date_text": "2026 年 12 月 23 日，星期三",
+  "news_window": "12/23 13:30",
   "market_tone": "中性",
   "market_tone_class": "neutral-text",
   "market_summary": "今日尚無足夠新聞可供摘要，請留意開盤後市場實際反應。",
   "signal_row": [],
   "taiex": {
-    "value": "38,667",
-    "change": "-2.16%",
-    "change_pct": "-2.16%",
+    "value": "37,350",
+    "change": "-5.49%",
+    "change_pct": "-5.49%",
     "tone": "negative",
     "chart_points": [
-      36866.51953125,
       38267.23046875,
       38437.37890625,
       39520.69140625,
-      38667.48828125
+      37349.671875
     ]
   },
   "markets": [
@@ -29,48 +28,81 @@
     ],
     [
       "NASDAQ",
-      "25,017.28",
-      "+0.52%",
-      "positive"
+      "nan",
+      "+nan%",
+      "neutral-text"
     ],
     [
       "S&P 500",
-      "7,349.16",
-      "+0.66%",
-      "positive"
+      "nan",
+      "+nan%",
+      "neutral-text"
     ],
     [
       "日經 225",
-      "61,013.60",
-      "-0.69%",
+      "60,200.82",
+      "-2.01%",
       "negative"
     ],
     [
       "美元／台幣",
-      "33.10",
-      "+0.00%",
+      "33.11",
+      "+0.28%",
       "positive"
     ],
     [
       "台積電 ADR",
-      "358.04",
-      "+0.84%",
-      "positive"
+      "nan",
+      "+nan%",
+      "neutral-text"
     ],
     [
       "布蘭特原油",
-      "88.57",
-      "-2.25%",
+      "90.51",
+      "-3.61%",
       "negative"
     ],
     [
       "美 10 年債",
       "5.01%",
-      "+0.03",
+      "+0.00",
       "positive"
     ]
   ],
   "news": [],
   "sectors": [],
-  "watchlist_holdings": []
+  "watchlist_holdings": [
+    {
+      "symbol": "2454",
+      "name": "聯發科",
+      "signal": "偏空",
+      "reason": "受大盤急跌與半導體板塊走弱拖累，聯發科短期走勢承壓。然而中長期展望仍視其旗艦手機晶片出貨與AI布局進展而定，整體基本面待後續數據驗證。",
+      "tone": "bear",
+      "price": "3,540.00",
+      "price_change": "-5.09%",
+      "price_trend": "negative",
+      "margin": {
+        "margin_balance": 10569,
+        "margin_change": -120,
+        "short_balance": 31,
+        "short_change": -4
+      }
+    },
+    {
+      "symbol": "3711",
+      "name": "日月光投控",
+      "signal": "偏空",
+      "reason": "受到大盤大幅重挫影響，日月光投控短期股價恐面臨系統性修正與資金撤出的壓力。長期營運仍看好先進封裝需求帶動，需待市場恐慌情緒回穩後回歸基本面。",
+      "tone": "bear",
+      "price": "499.50",
+      "price_change": "-5.75%",
+      "price_trend": "negative",
+      "margin": {
+        "margin_balance": 9527,
+        "margin_change": 93,
+        "short_balance": 140,
+        "short_change": -28
+      }
+    }
+  ]
 }
