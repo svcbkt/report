@@ -1,25 +1,12 @@
 {
-  "generated_at": "2026-12-24T13:51:12.101358+08:00",
-  "prices_updated_at": "2026-12-24T14:58:56.337920+08:00",
-  "report_date_text": "2026 年 12 月 24 日，星期四",
-  "news_window": "12/24 13:30",
-  "market_tone": "偏多",
-  "market_tone_class": "positive",
-  "market_summary": "受美中關係改善與美股科技巨擘大漲激勵，台股短期在電子與AI供應鏈領軍下呈現震盪偏多走勢。",
-  "signal_row": [
-    {
-      "label": "美股焦點",
-      "text": "中性",
-      "arrow": "→",
-      "tone": "neutral-text"
-    },
-    {
-      "label": "台股焦點",
-      "text": "偏多",
-      "arrow": "↑",
-      "tone": "positive"
-    }
-  ],
+  "generated_at": "2026-12-25T13:39:52.904762+08:00",
+  "prices_updated_at": "2026-12-25T13:39:52.904762+08:00",
+  "report_date_text": "2026 年 12 月 25 日，星期五",
+  "news_window": "12/25 13:30",
+  "market_tone": "中性",
+  "market_tone_class": "neutral-text",
+  "market_summary": "今日尚無足夠新聞可供摘要，請留意開盤後市場實際反應。",
+  "signal_row": [],
   "taiex": {
     "value": "38,040",
     "change": "+2.06%",
@@ -36,132 +23,54 @@
   "markets": [
     [
       "費城半導體",
-      "9,831.27",
-      "+1.75%",
-      "positive"
+      "9,743.25",
+      "-0.90%",
+      "negative"
     ],
     [
       "NASDAQ",
-      "25,028.96",
-      "+1.14%",
+      "25,187.15",
+      "+0.63%",
       "positive"
     ],
     [
       "S&P 500",
-      "7,378.44",
-      "+0.82%",
+      "7,430.93",
+      "+0.71%",
       "positive"
     ],
     [
       "日經 225",
-      "60,615.39",
-      "+0.70%",
-      "positive"
+      "60,263.88",
+      "-0.58%",
+      "negative"
     ],
     [
       "美元／台幣",
-      "33.04",
-      "-0.12%",
+      "32.97",
+      "-0.26%",
       "negative"
     ],
     [
       "台積電 ADR",
-      "349.85",
-      "+0.80%",
-      "positive"
+      "348.11",
+      "-0.50%",
+      "negative"
     ],
     [
       "布蘭特原油",
-      "87.78",
-      "-3.17%",
-      "negative"
+      "90.80",
+      "+0.17%",
+      "positive"
     ],
     [
       "美 10 年債",
       "5.03%",
-      "+0.02",
-      "positive"
+      "+0.00",
+      "neutral-text"
     ]
   ],
-  "news": [
-    [
-      "台股收盤大漲逾700點強勢反彈",
-      "台股短期雖出現跌深強彈，但成交量明顯急縮顯示多頭追價意願不足。預期大盤短期將呈現量縮震盪打底的觀望格局。",
-      "中性",
-      "neutral-text",
-      "美股焦點"
-    ],
-    [
-      "成交量急縮顯現市場追價意願謹慎",
-      "台股短期雖出現跌深強彈，但成交量明顯急縮顯示多頭追價意願不足。預期大盤短期將呈現量縮震盪打底的觀望格局。",
-      "中性",
-      "neutral-text",
-      "美股焦點"
-    ],
-    [
-      "美中談判傳佳音緩和市場憂慮",
-      "受美中關係改善與美股科技巨擘大漲激勵，台股短期在電子與AI供應鏈領軍下呈現震盪偏多走勢。",
-      "偏多",
-      "positive",
-      "台股焦點"
-    ],
-    [
-      "輝達大漲帶動AI概念股反彈氣勢",
-      "受美中關係改善與美股科技巨擘大漲激勵，台股短期在電子與AI供應鏈領軍下呈現震盪偏多走勢。",
-      "偏多",
-      "positive",
-      "台股焦點"
-    ]
-  ],
+  "news": [],
   "sectors": [],
-  "watchlist_holdings": [
-    {
-      "symbol": "3189",
-      "name": "景碩",
-      "signal": "中性",
-      "reason": "受惠於台灣PCB總產值創新高及AI推動高階載板需求，公司營收具備長線支撐。然而獲利能力能否同步回升，仍取決於終端消費電子復甦力道與高階產品比重。",
-      "tone": "watch",
-      "price": "357.50",
-      "price_change": "+0.85%",
-      "price_trend": "positive",
-      "margin": {
-        "margin_balance": 13679,
-        "margin_change": -34,
-        "short_balance": 137,
-        "short_change": 27
-      }
-    },
-    {
-      "symbol": "2454",
-      "name": "聯發科",
-      "signal": "中性",
-      "reason": "隨著大盤氣氛回溫帶動整體電子權值股，聯發科短期股價受整體大盤關聯度高。中長期營收成長力道仍取決於高階AI手機晶片滲透率與消費性電子需求的復甦狀況。",
-      "tone": "watch",
-      "price": "3,515.00",
-      "price_change": "+0.14%",
-      "price_trend": "positive",
-      "margin": {
-        "margin_balance": 10520,
-        "margin_change": -49,
-        "short_balance": 26,
-        "short_change": -5
-      }
-    },
-    {
-      "symbol": "3711",
-      "name": "日月光投控",
-      "signal": "偏多",
-      "reason": "受惠美中貿易局勢暫告緩和及博通等AI客戶需求強勁，日月光投控在先進封裝（CoWoS/SiP）接單動能明朗。短期內受AI伺服器與邊緣運算晶片封測需求支撐，營收與本業獲利維持穩健成長趨勢。",
-      "tone": "bull",
-      "price": "508.00",
-      "price_change": "+2.32%",
-      "price_trend": "positive",
-      "margin": {
-        "margin_balance": 9570,
-        "margin_change": 43,
-        "short_balance": 111,
-        "short_change": -29
-      }
-    }
-  ]
+  "watchlist_holdings": []
 }
