@@ -1,12 +1,19 @@
 {
-  "generated_at": "2026-12-31T13:58:54.075323+08:00",
-  "prices_updated_at": "2026-12-31T15:38:49.524676+08:00",
-  "report_date_text": "2026 年 12 月 31 日，星期四",
-  "news_window": "12/31 13:30",
-  "market_tone": "中性",
-  "market_tone_class": "neutral-text",
-  "market_summary": "今日尚無足夠新聞可供摘要，請留意開盤後市場實際反應。",
-  "signal_row": [],
+  "generated_at": "2027-01-01T14:31:39.393270+08:00",
+  "prices_updated_at": "2027-01-01T14:31:39.393270+08:00",
+  "report_date_text": "2027 年 01 月 01 日，星期五",
+  "news_window": "01/01 13:30",
+  "market_tone": "偏多",
+  "market_tone_class": "positive",
+  "market_summary": "受惠於強勁的總體經濟數據與景氣續紅支撐，加上法人封關前積極卡位題材股，台股短期在元月效應帶動下預期呈現震盪偏多格局。",
+  "signal_row": [
+    {
+      "label": "台股焦點",
+      "text": "偏多",
+      "arrow": "↑",
+      "tone": "positive"
+    }
+  ],
   "taiex": {
     "value": "38,835",
     "change": "-0.62%",
@@ -23,20 +30,20 @@
   "markets": [
     [
       "費城半導體",
-      "9,491.35",
-      "-1.49%",
+      "9,339.92",
+      "-1.60%",
       "negative"
     ],
     [
       "NASDAQ",
-      "24,729.82",
-      "-0.83%",
+      "24,493.17",
+      "-0.96%",
       "negative"
     ],
     [
       "S&P 500",
-      "7,331.44",
-      "-0.84%",
+      "7,265.61",
+      "-0.90%",
       "negative"
     ],
     [
@@ -47,24 +54,72 @@
     ],
     [
       "美元／台幣",
-      "33.06",
+      "33.07",
       "+0.18%",
       "positive"
     ],
     [
       "台積電 ADR",
-      "341.38",
-      "-0.35%",
+      "339.09",
+      "-0.67%",
       "negative"
     ],
     [
       "美 10 年債",
-      "5.06%",
-      "-0.01",
-      "negative"
+      "5.20%",
+      "+0.14",
+      "positive"
     ]
   ],
-  "news": [],
+  "news": [
+    [
+      "總經數據強勁：估GDP保6衝7與景氣燈號連12紅",
+      "受惠於強勁的總體經濟數據與景氣續紅支撐，加上法人封關前積極卡位題材股，台股短期在元月效應帶動下預期呈現震盪偏多格局。",
+      "偏多",
+      "positive",
+      "台股焦點"
+    ],
+    [
+      "投信封關日卡位資安族群，醞釀元月行情",
+      "受惠於強勁的總體經濟數據與景氣續紅支撐，加上法人封關前積極卡位題材股，台股短期在元月效應帶動下預期呈現震盪偏多格局。",
+      "偏多",
+      "positive",
+      "台股焦點"
+    ]
+  ],
   "sectors": [],
-  "watchlist_holdings": []
+  "watchlist_holdings": [
+    {
+      "symbol": "3189",
+      "name": "景碩",
+      "signal": "偏多",
+      "reason": "隨著輝達等大廠擴大AI供應鏈布局，帶動高階ABF載板需求回升，景碩可望受惠產業復甦趨勢並持續優化產品結構。",
+      "tone": "bull",
+      "price": "393.50",
+      "price_change": "-0.51%",
+      "price_trend": "negative",
+      "margin": {
+        "margin_balance": 14292,
+        "margin_change": 388,
+        "short_balance": 239,
+        "short_change": -19
+      }
+    },
+    {
+      "symbol": "3711",
+      "name": "日月光投控",
+      "signal": "偏多",
+      "reason": "受惠於AI伺服器及台積電引領的先進封裝產業鏈擴張，日月光投控作為封測龍頭，短期營運動能維持穩健。隨著整體半導體供應鏈景氣復甦，中短期營運展望正向發展。",
+      "tone": "bull",
+      "price": "511.00",
+      "price_change": "-0.58%",
+      "price_trend": "negative",
+      "margin": {
+        "margin_balance": 9695,
+        "margin_change": -52,
+        "short_balance": 87,
+        "short_change": 4
+      }
+    }
+  ]
 }
